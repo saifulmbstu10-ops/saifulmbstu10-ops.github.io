@@ -84,6 +84,7 @@ h3.sub{font-family:var(--serif);font-weight:500;font-size:1.4rem;margin:48px 0 1
 .side ul+h4{margin-top:28px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .card{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:26px;border-top:3px solid var(--tone,var(--accent))}
+.card.wide{grid-column:1/-1;--tone:var(--sky)}
 .card:nth-child(2){--tone:var(--indigo)}
 .card .meta{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--muted);margin-bottom:10px}
 .card .kind{font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tone,var(--accent))}
@@ -247,8 +248,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div></section>
 
 <section id="research"><div class="wrap">
-  <div class="head"><span class="label"><b>02 —</b> Current research</span><h2>Two labs, one question</h2></div>
+  <div class="head"><span class="label"><b>02 —</b> Current research</span><h2>At the bench and on the computer</h2></div>
   <div class="cards reveal">
+    <article class="card wide">
+      <div class="meta"><span class="kind">Experiment</span><span>Oct 2026 – present</span></div>
+      <h3>Cu-substituted thiospinel Fe<sub>1-x</sub>Cu<sub>x</sub>Cr<sub>2</sub>S<sub>4</sub></h3>
+      <div class="where">M.Sc. practical course · University of Augsburg, Germany</div>
+      <ul>
+        <li>Synthesized Fe<sub>1-x</sub>Cu<sub>x</sub>Cr<sub>2</sub>S<sub>4</sub> samples.</li>
+        <li>Characterized the effect of Cu-for-Fe substitution on the crystal structure by XRD and on the magnetic properties by magnetometry.</li>
+      </ul>
+      <div class="tags"><span class="tag">Sample synthesis</span><span class="tag">XRD</span><span class="tag">Magnetometry</span></div>
+    </article>
     <article class="card">
       <div class="meta"><span class="kind">Experiment</span><span>Sep 2021 – Nov 2022</span></div>
       <h3>Perovskite cathode materials for solid oxide fuel cells</h3>
@@ -395,7 +406,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M7.5 15h9"/></svg></div>
           <h3>Experimental</h3>
           <p>Synthesis of doped perovskite oxides and analysis of structural and thermal data.</p>
-          <div class="tags"><span class="tag">Solid-state synthesis</span><span class="tag">XRD</span><span class="tag">TGA</span><span class="tag">Raman spectroscopy</span></div>
+          <div class="tags"><span class="tag">Solid-state synthesis</span><span class="tag">XRD</span><span class="tag">TGA</span><span class="tag">Raman spectroscopy</span><span class="tag">Magnetometry</span></div>
         </div>
         <div class="skill">
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></div>
